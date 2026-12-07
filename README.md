@@ -2,4 +2,8 @@
 
 Portfolio of my work and graphics skills
 
-About, Contact, Index, Projects, Resume pages
+About, Home, Projects, Resume pages
+
+AI was used to assist writing paragraphs
+
+https://caelynite.github.io/myfirstportfolio/
